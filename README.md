@@ -11,7 +11,6 @@ Tugas ini merupakan kelanjutan dari proyek sebelumnya, di mana struktur halaman 
 - **Login Page**: Penambahan halaman login baru dengan desain yang selaras dengan tema aplikasi.
 
 ## 📂 Struktur Direktori Baru
-```text
 src/
 ├── components/     # Komponen penunjang (Navbar, Footer)
 ├── pages/          # Halaman utama hasil refactor
